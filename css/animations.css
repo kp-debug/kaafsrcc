@@ -1,0 +1,328 @@
+/* Animations CSS file for University SRC Homepage */
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Entrance Animations for Sections */
+.section-header {
+  animation: fadeIn 1s ease-out;
+}
+
+.hero-section {
+  animation: fadeIn 1s ease-out;
+}
+
+.news-section {
+  animation: fadeIn 1s ease-out 0.2s both;
+}
+
+.events-section {
+  animation: fadeIn 1s ease-out 0.4s both;
+}
+
+.leaders-section {
+  animation: fadeIn 1s ease-out 0.6s both;
+}
+
+.shop-section {
+  animation: fadeIn 1s ease-out 0.8s both;
+}
+
+.site-footer {
+  animation: fadeIn 1s ease-out 1s both;
+}
+
+/* Hover Effects for Interactive Elements */
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+  transform: translateY(-1px);
+}
+
+/* News Card Animations */
+.news-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3);
+}
+
+.news-image {
+  overflow: hidden;
+  position: relative;
+  height: 250px;
+  border-radius: var(--border-radius-md);
+}
+
+.news-image img {
+  transition: transform 0.5s ease;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.news-card:hover .news-image img {
+  transform: scale(1.1);
+}
+
+/* Event Item Animations */
+.event-item {
+  transition: transform 0.3s ease;
+}
+
+.event-item:hover {
+  transform: translateX(5px);
+}
+
+/* Leader Card Animations */
+.leader-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.leader-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3);
+}
+
+.leader-image {
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.leader-image img {
+  transition: transform 0.5s ease;
+}
+
+.leader-card:hover .leader-image img {
+  transform: scale(1.1);
+}
+
+/* Product Card Animations */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3);
+}
+
+.product-image {
+  overflow: hidden;
+  position: relative;
+}
+
+.product-image img {
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.1);
+}
+
+.add-to-cart {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover .add-to-cart {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero Section Animations */
+.slide-text {
+  animation: fadeInUp 1s ease-out 0.5s both;
+}
+
+.slide-cta {
+  animation: fadeInUp 1s ease-out 0.7s both;
+}
+
+/* Mobile Menu Animation */
+.mobile-navigation-overlay {
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.mobile-nav-item {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.mobile-nav-item:nth-child(1) { animation-delay: 0.1s; }
+.mobile-nav-item:nth-child(2) { animation-delay: 0.2s; }
+.mobile-nav-item:nth-child(3) { animation-delay: 0.3s; }
+.mobile-nav-item:nth-child(4) { animation-delay: 0.4s; }
+.mobile-nav-item:nth-child(5) { animation-delay: 0.5s; }
+.mobile-nav-item:nth-child(6) { animation-delay: 0.6s; }
+.mobile-nav-item:nth-child(7) { animation-delay: 0.7s; }
+
+/* Shopping Cart Animation */
+.shopping-cart {
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.shopping-cart.active {
+  transform: translateX(0);
+}
+
+.cart-header,
+.cart-content,
+.cart-footer {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.shopping-cart.active .cart-header {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.1s;
+}
+
+.shopping-cart.active .cart-content {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+
+.shopping-cart.active .cart-footer {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.3s;
+}
+
+/* Micro-interactions */
+.nav-link::after {
+  transition: width 0.3s ease;
+}
+
+.hamburger-icon,
+.hamburger-icon::before,
+.hamburger-icon::after {
+  transition: all 0.3s ease;
+}
+
+/* Parallax Scrolling Effects */
+/* Removed for video background compatibility */
+
+/* Loading Animations */
+.loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: var(--color-accent); /* Brighter accent color */
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Pulse Animation for Buttons */
+.btn-pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Bounce Animation for Notifications */
+.notification {
+  animation: bounce 1s infinite;
+}

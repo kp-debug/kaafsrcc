@@ -1,0 +1,553 @@
+/* Responsive CSS file for University SRC Homepage */
+
+/* Extra Small Devices (Phones, 0px and up) */
+@media (min-width: 0px) {
+  .container {
+    width: 95%;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.8rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+  .header-content {
+    padding: 0 10px;
+  }
+  
+  .logo img {
+    width: 120px;
+  }
+  
+  .mobile-menu-toggle {
+    display: block;
+    z-index: 1001;
+  }
+  
+  .main-navigation {
+    display: none;
+  }
+  
+  .hero-section {
+    height: 100vh;
+    min-height: 500px;
+    position: relative;
+  }
+  
+  .slide-text {
+    padding: 0 20px;
+    text-align: center;
+  }
+  
+  .slide-title {
+    font-size: 2rem;
+  }
+  
+  .slide-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .slide-cta {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .btn {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+  
+  .section-header {
+    padding: 0 15px;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1rem;
+  }
+  
+  .news-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .events-list {
+    gap: 30px;
+  }
+  
+  .event-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .event-date {
+    margin-bottom: 15px;
+  }
+  
+  .event-actions {
+    justify-content: center;
+  }
+  
+  .leaders-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 30px;
+  }
+  
+  .leader-card {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+  
+  .shop-categories {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .category-btn {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 30px;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .footer-social {
+    justify-content: center;
+  }
+  
+  .footer-links {
+    padding: 0;
+  }
+  
+  .cart-content {
+    padding: 20px 15px;
+  }
+}
+
+/* Small Devices (Phones, 576px and up) */
+@media (min-width: 576px) {
+  .container {
+    width: 90%;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+  }
+  
+  .slide-title {
+    font-size: 2.2rem;
+  }
+  
+  .news-grid {
+    gap: 25px;
+  }
+  
+  .events-list {
+    gap: 25px;
+  }
+  
+  .leaders-grid {
+    gap: 25px;
+  }
+  
+  .products-grid {
+    gap: 25px;
+  }
+  
+  .footer-content {
+    gap: 30px;
+  }
+}
+
+/* Medium Devices (Tablets, 768px and up) */
+@media (min-width: 768px) {
+  .mobile-menu-toggle {
+    display: none;
+  }
+  
+  .main-navigation {
+    display: block;
+  }
+  
+  .mobile-navigation-overlay {
+    display: none;
+  }
+  
+  .slide-title {
+    font-size: 2.5rem;
+  }
+  
+  .slide-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .slide-cta {
+    flex-direction: row;
+    gap: 20px;
+  }
+  
+  .btn {
+    width: auto;
+    margin: 0;
+  }
+  
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .event-item {
+    flex-direction: row;
+    text-align: left;
+  }
+  
+  .event-date {
+    margin-bottom: 0;
+    margin-right: 20px;
+  }
+  
+  .event-actions {
+    justify-content: flex-start;
+  }
+  
+  .leaders-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  .footer-content {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: left;
+  }
+  
+  .footer-social {
+    justify-content: flex-start;
+  }
+}
+
+/* Large Devices (Desktops, 992px and up) */
+@media (min-width: 992px) {
+  .container {
+    width: 90%;
+    max-width: 1200px;
+  }
+  
+  h1 {
+    font-size: 3rem;
+  }
+  
+  h2 {
+    font-size: 2.5rem;
+  }
+  
+  h3 {
+    font-size: 2rem;
+  }
+  
+  .slide-title {
+    font-size: 3rem;
+  }
+  
+  .slide-subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .news-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  
+  .leaders-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+  
+  .shop-categories {
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+  
+  .category-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
+
+/* Extra Large Devices (Large Desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1300px;
+  }
+  
+  .slide-title {
+    font-size: 3.5rem;
+  }
+  
+  .slide-subtitle {
+    font-size: 1.4rem;
+  }
+  
+  .news-grid {
+    gap: 50px;
+  }
+  
+  .leaders-grid {
+    gap: 50px;
+  }
+  
+  .products-grid {
+    gap: 50px;
+  }
+}
+
+/* High Resolution Screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Adjustments for high DPI screens */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  .btn {
+    transform: translateZ(0);
+  }
+}
+
+/* Touch Devices */
+@media (hover: none) and (pointer: coarse) {
+  /* Remove hover effects on touch devices */
+  .btn:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  .news-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  .news-card:hover .news-image img {
+    transform: none;
+  }
+  
+  .event-item:hover {
+    transform: none;
+  }
+  
+  .leader-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  .leader-card:hover .leader-image img {
+    transform: none;
+  }
+  
+  .product-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  .product-card:hover .product-image img {
+    transform: none;
+  }
+  
+  .add-to-cart {
+    opacity: 1;
+    transform: none;
+  }
+  
+  /* Larger touch targets */
+  .nav-link {
+    padding: 15px 0;
+  }
+  
+  .btn {
+    padding: 15px 25px;
+  }
+  
+  .carousel-control {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .site-header,
+  .mobile-menu-toggle,
+  .mobile-navigation-overlay,
+  .carousel-control,
+  .carousel-indicators,
+  .shopping-cart,
+  .site-footer {
+    display: none;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+  
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+  
+  .btn {
+    background: white;
+    color: black;
+    border: 1px solid black;
+  }
+}
+
+/* Dark Mode Override */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #020c1b; /* Deeper dark blue */
+    --color-secondary: #0a192f; /* Darker blue */
+    --color-text-primary: #FFFF00; /* Yellow text */
+    --color-text-secondary: #a8b2d1; /* Brighter secondary text */
+    --color-white: #FFFF00; /* Yellow */
+    --color-black: #000000; /* Pure black */
+  }
+}
+
+/* Light Mode Override */
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-primary: #f8f9fa;
+    --color-secondary: #e9ecef;
+    --color-text-primary: #212529;
+    --color-text-secondary: #495057;
+    --color-white: #FFFF00;
+    --color-black: #000000;
+  }
+  
+  .site-header {
+    background-color: rgba(248, 249, 250, 0.9); /* Slightly more opaque header */
+  }
+  
+  .mobile-navigation-overlay {
+    background-color: rgba(248, 249, 250, 0.95);
+  }
+  
+  .site-footer {
+    background-color: #e9ecef;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .hero-section {
+    scroll-behavior: auto;
+  }
+}
+
+/* Landscape Orientation */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero-section {
+    height: auto;
+    min-height: 400px;
+  }
+  
+  .slide-text {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+
+/* Portrait Orientation */
+@media (orientation: portrait) {
+  .hero-section {
+    height: 100vh;
+    min-height: 600px;
+  }
+}
+
+/* Carousel Responsive Styles */
+@media (max-width: 767px) {
+  .carousel-slide {
+    flex-direction: column;
+  }
+  
+  .carousel-content {
+    padding: var(--spacing-sm);
+  }
+  
+  .carousel-title {
+    font-size: 1.5rem;
+  }
+  
+  .carousel-description {
+    font-size: 0.9rem;
+  }
+  
+  .carousel-control {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+  
+  .carousel-control.prev {
+    left: 10px;
+  }
+  
+  .carousel-control.next {
+    right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-control {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+  
+  .indicator {
+    width: 10px;
+    height: 10px;
+    margin: 0 3px;
+  }
+}
